@@ -316,5 +316,37 @@ body {
   }
 }
 
+/* Dedicated classes for the video page so image pages aren't affected */
+.video-pag-principal {
+  max-width: 1000px;
+  height: auto;
+  position: relative;
+  margin: auto;
+  margin-bottom: 50px;
+}
+
+.video-paginas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 87.5%;
+  margin: auto;
+  padding-bottom: 40px;
+}
+
+.video-paginas video {
+  width: 100%;
+  height: auto;
+}
+
+.video-title {
+  color: white;
+  text-align: center;
+  margin-top: 15px;
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.5em;
+  letter-spacing: 1px;
+}
+
 
 
