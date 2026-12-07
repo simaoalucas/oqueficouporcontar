@@ -328,7 +328,7 @@ body {
 .video-paginas {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start; /* Aligns both the video and title to the left */
   width: 87.5%;
   margin: auto;
   padding-bottom: 40px;
@@ -341,7 +341,7 @@ body {
 
 .video-title {
   color: white;
-  text-align: center;
+  text-align: left; /* Aligns the text to the left */
   margin-top: 15px;
   font-family: "Bodoni Moda", serif;
   font-size: 1.5em;
